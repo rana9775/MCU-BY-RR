@@ -1,0 +1,666 @@
+[
+  {
+    "order": 1,
+    "num_str": "01",
+    "title": "Iron Man",
+    "filename": "01_iron_man.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\01_iron_man.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg"
+  },
+  {
+    "order": 2,
+    "num_str": "02",
+    "title": "The Incredible Hulk",
+    "filename": "02_the_incredible_hulk.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\02_the_incredible_hulk.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f0/The_Incredible_Hulk_%28film%29_poster.jpg"
+  },
+  {
+    "order": 3,
+    "num_str": "03",
+    "title": "Iron Man 2",
+    "filename": "03_iron_man_2.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\03_iron_man_2.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Iron_Man_2_poster.jpg"
+  },
+  {
+    "order": 4,
+    "num_str": "04",
+    "title": "Thor",
+    "filename": "04_thor.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\04_thor.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/95/Thor_%28film%29_poster.jpg"
+  },
+  {
+    "order": 5,
+    "num_str": "05",
+    "title": "Captain America: The First Avenger",
+    "filename": "05_captain_america_the_first_avenger.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\05_captain_america_the_first_avenger.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.jpg"
+  },
+  {
+    "order": 6,
+    "num_str": "06",
+    "title": "The Avengers",
+    "filename": "06_the_avengers.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\06_the_avengers.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg"
+  },
+  {
+    "order": 7,
+    "num_str": "07",
+    "title": "Iron Man 3",
+    "filename": "07_iron_man_3.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\07_iron_man_3.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/19/Iron_Man_3_poster.jpg"
+  },
+  {
+    "order": 8,
+    "num_str": "08",
+    "title": "Thor: The Dark World",
+    "filename": "08_thor_the_dark_world.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\08_thor_the_dark_world.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Thor_The_Dark_World_poster.jpg"
+  },
+  {
+    "order": 9,
+    "num_str": "09",
+    "title": "Captain America: The Winter Soldier",
+    "filename": "09_captain_america_the_winter_soldier.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\09_captain_america_the_winter_soldier.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Captain_America_The_Winter_Soldier_poster.jpg"
+  },
+  {
+    "order": 10,
+    "num_str": "10",
+    "title": "Guardians of the Galaxy",
+    "filename": "10_guardians_of_the_galaxy.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\10_guardians_of_the_galaxy.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/33/Guardians_of_the_Galaxy_%28film%29_poster.jpg"
+  },
+  {
+    "order": 11,
+    "num_str": "11",
+    "title": "Avengers: Age of Ultron",
+    "filename": "11_avengers_age_of_ultron.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\11_avengers_age_of_ultron.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_Age_of_Ultron_poster.jpg"
+  },
+  {
+    "order": 12,
+    "num_str": "12",
+    "title": "Ant-Man",
+    "filename": "12_ant-man.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\12_ant-man.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/12/Ant-Man_%28film%29_poster.jpg"
+  },
+  {
+    "order": 13,
+    "num_str": "13",
+    "title": "Captain America: Civil War",
+    "filename": "13_captain_america_civil_war.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\13_captain_america_civil_war.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg"
+  },
+  {
+    "order": 14,
+    "num_str": "14",
+    "title": "Doctor Strange",
+    "filename": "14_doctor_strange.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\14_doctor_strange.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Doctor_Strange_%282016_film%29_poster.jpg"
+  },
+  {
+    "order": 15,
+    "num_str": "15",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "filename": "15_guardians_of_the_galaxy_vol._2.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\15_guardians_of_the_galaxy_vol._2.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/32/Guardians_of_the_Galaxy_Vol._2_poster.jpg"
+  },
+  {
+    "order": 16,
+    "num_str": "16",
+    "title": "Spider-Man: Homecoming",
+    "filename": "16_spider-man_homecoming.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\16_spider-man_homecoming.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f9/Spider-Man_Homecoming_poster.jpg"
+  },
+  {
+    "order": 17,
+    "num_str": "17",
+    "title": "Thor: Ragnarok",
+    "filename": "17_thor_ragnarok.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\17_thor_ragnarok.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg"
+  },
+  {
+    "order": 18,
+    "num_str": "18",
+    "title": "Black Panther",
+    "filename": "18_black_panther.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\18_black_panther.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg"
+  },
+  {
+    "order": 19,
+    "num_str": "19",
+    "title": "Avengers: Infinity War",
+    "filename": "19_avengers_infinity_war.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\19_avengers_infinity_war.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg"
+  },
+  {
+    "order": 20,
+    "num_str": "20",
+    "title": "Ant-Man and the Wasp",
+    "filename": "20_ant-man_and_the_wasp.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\20_ant-man_and_the_wasp.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/2c/Ant-Man_and_the_Wasp_poster.jpg"
+  },
+  {
+    "order": 21,
+    "num_str": "21",
+    "title": "Captain Marvel",
+    "filename": "21_captain_marvel.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\21_captain_marvel.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg"
+  },
+  {
+    "order": 22,
+    "num_str": "22",
+    "title": "Avengers: Endgame",
+    "filename": "22_avengers_endgame.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\22_avengers_endgame.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg"
+  },
+  {
+    "order": 23,
+    "num_str": "23",
+    "title": "Spider-Man: Far From Home",
+    "filename": "23_spider-man_far_from_home.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\23_spider-man_far_from_home.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spider-Man_Far_From_Home_poster.jpg"
+  },
+  {
+    "order": 24,
+    "num_str": "24",
+    "title": "Black Widow",
+    "filename": "24_black_widow.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\24_black_widow.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Black_Widow_%282021_film%29_poster.jpg"
+  },
+  {
+    "order": 25,
+    "num_str": "25",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "filename": "25_shang-chi_and_the_legend_of_the_ten_rings.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\25_shang-chi_and_the_legend_of_the_ten_rings.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/74/Shang-Chi_and_the_Legend_of_the_Ten_Rings_poster.jpeg"
+  },
+  {
+    "order": 26,
+    "num_str": "26",
+    "title": "Eternals",
+    "filename": "26_eternals.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\26_eternals.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/9b/Eternals_%28film%29_poster.jpeg"
+  },
+  {
+    "order": 27,
+    "num_str": "27",
+    "title": "Spider-Man: No Way Home",
+    "filename": "27_spider-man_no_way_home.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\27_spider-man_no_way_home.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg"
+  },
+  {
+    "order": 28,
+    "num_str": "28",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "filename": "28_doctor_strange_in_the_multiverse_of_madness.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\28_doctor_strange_in_the_multiverse_of_madness.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/17/Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg"
+  },
+  {
+    "order": 29,
+    "num_str": "29",
+    "title": "Thor: Love and Thunder",
+    "filename": "29_thor_love_and_thunder.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\29_thor_love_and_thunder.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/88/Thor_Love_and_Thunder_poster.jpeg"
+  },
+  {
+    "order": 30,
+    "num_str": "30",
+    "title": "Black Panther: Wakanda Forever",
+    "filename": "30_black_panther_wakanda_forever.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\30_black_panther_wakanda_forever.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Black_Panther_Wakanda_Forever_poster.jpg"
+  },
+  {
+    "order": 31,
+    "num_str": "31",
+    "title": "WandaVision",
+    "filename": "31_wandavision.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\31_wandavision.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/20/WandaVision_logo.png"
+  },
+  {
+    "order": 32,
+    "num_str": "32",
+    "title": "The Falcon and the Winter Soldier",
+    "filename": "32_the_falcon_and_the_winter_soldier.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\32_the_falcon_and_the_winter_soldier.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/9a/The_Falcon_and_the_Winter_Soldier_logo.png"
+  },
+  {
+    "order": 33,
+    "num_str": "33",
+    "title": "Loki",
+    "filename": "33_loki.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\33_loki.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Loki_season_1_poster.jpeg"
+  },
+  {
+    "order": 34,
+    "num_str": "34",
+    "title": "What If...?",
+    "filename": "34_what_if....jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\34_what_if....jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/b/b6/What_If...%3F_%28TV_series%29_logo.png"
+  },
+  {
+    "order": 35,
+    "num_str": "35",
+    "title": "Hawkeye",
+    "filename": "35_hawkeye.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\35_hawkeye.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/7a/Hawkeye_%28miniseries%29_logo.png"
+  },
+  {
+    "order": 36,
+    "num_str": "36",
+    "title": "Moon Knight",
+    "filename": "36_moon_knight.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\36_moon_knight.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a8/Moon_Knight_%28miniseries%29_logo.jpg"
+  },
+  {
+    "order": 37,
+    "num_str": "37",
+    "title": "Ms. Marvel",
+    "filename": "37_ms._marvel.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\37_ms._marvel.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/ac/Ms._Marvel_%28miniseries%29_logo.jpg"
+  },
+  {
+    "order": 38,
+    "num_str": "38",
+    "title": "She-Hulk: Attorney at Law",
+    "filename": "38_she-hulk_attorney_at_law.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\38_she-hulk_attorney_at_law.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/32/She-Hulk_Attorney_at_Law_logo.jpg"
+  },
+  {
+    "order": 39,
+    "num_str": "39",
+    "title": "Daredevil (Season 1\u20133)",
+    "filename": "39_daredevil_(season_13).jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\39_daredevil_(season_13).jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Daredevil_%28TV_series%29_logo.jpg"
+  },
+  {
+    "order": 40,
+    "num_str": "40",
+    "title": "Jessica Jones",
+    "filename": "40_jessica_jones.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\40_jessica_jones.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/22/Jessica_Jones_%28TV_series%29_logo.jpg"
+  },
+  {
+    "order": 41,
+    "num_str": "41",
+    "title": "Luke Cage",
+    "filename": "41_luke_cage.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\41_luke_cage.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/01/Luke_Cage_%28TV_series%29_logo.png"
+  },
+  {
+    "order": 42,
+    "num_str": "42",
+    "title": "Iron Fist",
+    "filename": "42_iron_fist.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\42_iron_fist.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Iron_Fist_%28TV_series%29_logo.png"
+  },
+  {
+    "order": 43,
+    "num_str": "43",
+    "title": "The Defenders",
+    "filename": "43_the_defenders.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\43_the_defenders.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/72/The_Defenders_%28miniseries%29_logo.jpg"
+  },
+  {
+    "order": 44,
+    "num_str": "44",
+    "title": "The Punisher",
+    "filename": "44_the_punisher.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\44_the_punisher.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Punisher_%28TV_series%29_logo.jpg"
+  },
+  {
+    "order": 45,
+    "num_str": "45",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "filename": "45_ant-man_and_the_wasp_quantumania.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\45_ant-man_and_the_wasp_quantumania.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/30/Ant-Man_and_the_Wasp_Quantumania_poster.jpg"
+  },
+  {
+    "order": 46,
+    "num_str": "46",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "filename": "46_guardians_of_the_galaxy_vol._3.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\46_guardians_of_the_galaxy_vol._3.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg"
+  },
+  {
+    "order": 47,
+    "num_str": "47",
+    "title": "The Marvels",
+    "filename": "47_the_marvels.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\47_the_marvels.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/7a/The_Marvels_poster.jpg"
+  },
+  {
+    "order": 48,
+    "num_str": "48",
+    "title": "Deadpool & Wolverine",
+    "filename": "48_deadpool_wolverine.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\48_deadpool_wolverine.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg"
+  },
+  {
+    "order": 49,
+    "num_str": "49",
+    "title": "Captain America: Brave New World",
+    "filename": "49_captain_america_brave_new_world.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\49_captain_america_brave_new_world.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a4/Captain_America_Brave_New_World_poster.jpg"
+  },
+  {
+    "order": 50,
+    "num_str": "50",
+    "title": "Thunderbolts*",
+    "filename": "50_thunderbolts.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\50_thunderbolts.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/90/Thunderbolts%2A_poster.jpg"
+  },
+  {
+    "order": 51,
+    "num_str": "51",
+    "title": "Secret Invasion",
+    "filename": "51_secret_invasion.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\51_secret_invasion.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/91/Secret_Invasion_%28miniseries%29_logo.jpg"
+  },
+  {
+    "order": 52,
+    "num_str": "52",
+    "title": "Loki (Season 2)",
+    "filename": "52_loki_(season_2).jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\52_loki_(season_2).jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/4b/Loki_season_2_poster.jpg"
+  },
+  {
+    "order": 53,
+    "num_str": "53",
+    "title": "Echo",
+    "filename": "53_echo.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\53_echo.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/99/Echo_%28miniseries%29_logo.jpg"
+  },
+  {
+    "order": 54,
+    "num_str": "54",
+    "title": "Agatha All Along",
+    "filename": "54_agatha_all_along.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\54_agatha_all_along.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/70/Agatha_All_Along_logo.jpg"
+  },
+  {
+    "order": 55,
+    "num_str": "55",
+    "title": "Daredevil: Born Again",
+    "filename": "55_daredevil_born_again.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\55_daredevil_born_again.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Daredevil_Born_Again_logo.jpeg"
+  },
+  {
+    "order": 56,
+    "num_str": "56",
+    "title": "Ironheart",
+    "filename": "56_ironheart.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\56_ironheart.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ironheart_%28miniseries%29_logo.png"
+  },
+  {
+    "order": 57,
+    "num_str": "57",
+    "title": "X-Men '97",
+    "filename": "57_x-men_97.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\57_x-men_97.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/X-Men_%2797_logo.png"
+  },
+  {
+    "order": 58,
+    "num_str": "58",
+    "title": "The Fantastic Four: First Steps",
+    "filename": "58_the_fantastic_four_first_steps.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\58_the_fantastic_four_first_steps.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/13/The_Fantastic_Four_First_Steps_poster.jpg"
+  },
+  {
+    "order": 59,
+    "num_str": "59",
+    "title": "Spider-Man: Brand New Day",
+    "filename": "59_spider-man_brand_new_day.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\59_spider-man_brand_new_day.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/7a/Spider-Man_3%2C_International_Poster.jpg"
+  },
+  {
+    "order": 60,
+    "num_str": "60",
+    "title": "Avengers: Doomsday",
+    "filename": "60_avengers_doomsday.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\60_avengers_doomsday.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg"
+  },
+  {
+    "order": 61,
+    "num_str": "61",
+    "title": "Avengers: Secret Wars",
+    "filename": "61_avengers_secret_wars.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\61_avengers_secret_wars.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Avengers_Doomsday_and_Secret_Wars_logos.png"
+  },
+  {
+    "order": 62,
+    "num_str": "62",
+    "title": "Venom",
+    "filename": "62_venom.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\62_venom.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/10/Venom_%282018_film%29_poster.png"
+  },
+  {
+    "order": 63,
+    "num_str": "63",
+    "title": "Venom: Let There Be Carnage",
+    "filename": "63_venom_let_there_be_carnage.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\63_venom_let_there_be_carnage.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a7/Venom_Let_There_Be_Carnage_poster.jpg"
+  },
+  {
+    "order": 64,
+    "num_str": "64",
+    "title": "Morbius",
+    "filename": "64_morbius.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\64_morbius.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Morbius_%28film%29_poster.jpg"
+  },
+  {
+    "order": 65,
+    "num_str": "65",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "filename": "65_spider-man_across_the_spider-verse.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\65_spider-man_across_the_spider-verse.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg"
+  },
+  {
+    "order": 66,
+    "num_str": "66",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "filename": "66_spider-man_beyond_the_spider-verse.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\66_spider-man_beyond_the_spider-verse.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Spider-Man_Beyond_the_Spider-Verse_logo.jpg"
+  },
+  {
+    "order": 67,
+    "num_str": "67",
+    "title": "Madame Web",
+    "filename": "67_madame_web.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\67_madame_web.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Madame_Web_%28film%29_poster.jpg"
+  },
+  {
+    "order": 68,
+    "num_str": "68",
+    "title": "Kraven the Hunter",
+    "filename": "68_kraven_the_hunter.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\68_kraven_the_hunter.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Kraven_the_Hunter_%28film%29_poster.jpg"
+  },
+  {
+    "order": 69,
+    "num_str": "69",
+    "title": "X-Men",
+    "filename": "69_x-men.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\69_x-men.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg"
+  },
+  {
+    "order": 70,
+    "num_str": "70",
+    "title": "X2: X-Men United",
+    "filename": "70_x2_x-men_united.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\70_x2_x-men_united.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/3e/X2_poster.jpg"
+  },
+  {
+    "order": 71,
+    "num_str": "71",
+    "title": "X-Men: The Last Stand",
+    "filename": "71_x-men_the_last_stand.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\71_x-men_the_last_stand.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg"
+  },
+  {
+    "order": 72,
+    "num_str": "72",
+    "title": "X-Men Origins: Wolverine",
+    "filename": "72_x-men_origins_wolverine.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\72_x-men_origins_wolverine.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/08/X-Men_Origins_Wolverine_theatrical_poster.jpg"
+  },
+  {
+    "order": 73,
+    "num_str": "73",
+    "title": "X-Men: First Class",
+    "filename": "73_x-men_first_class.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\73_x-men_first_class.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/55/X-MenFirstClassMoviePoster.jpg"
+  },
+  {
+    "order": 74,
+    "num_str": "74",
+    "title": "The Wolverine",
+    "filename": "74_the_wolverine.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\74_the_wolverine.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/74/The_Wolverine_posterUS.jpg"
+  },
+  {
+    "order": 75,
+    "num_str": "75",
+    "title": "X-Men: Days of Future Past",
+    "filename": "75_x-men_days_of_future_past.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\75_x-men_days_of_future_past.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/X-Men_Days_of_Future_Past_poster.jpg"
+  },
+  {
+    "order": 76,
+    "num_str": "76",
+    "title": "Deadpool",
+    "filename": "76_deadpool.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\76_deadpool.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/23/Deadpool_%282016_poster%29.png"
+  },
+  {
+    "order": 77,
+    "num_str": "77",
+    "title": "X-Men: Apocalypse",
+    "filename": "77_x-men_apocalypse.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\77_x-men_apocalypse.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/04/X-Men_-_Apocalypse.jpg"
+  },
+  {
+    "order": 78,
+    "num_str": "78",
+    "title": "Logan",
+    "filename": "78_logan.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\78_logan.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/37/Logan_2017_poster.jpg"
+  },
+  {
+    "order": 79,
+    "num_str": "79",
+    "title": "Deadpool 2",
+    "filename": "79_deadpool_2.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\79_deadpool_2.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Deadpool_2_poster.jpg"
+  },
+  {
+    "order": 80,
+    "num_str": "80",
+    "title": "X-Men: Dark Phoenix",
+    "filename": "80_x-men_dark_phoenix.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\80_x-men_dark_phoenix.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Dark_Phoenix_%28film%29.png"
+  },
+  {
+    "order": 81,
+    "num_str": "81",
+    "title": "The New Mutants",
+    "filename": "81_the_new_mutants.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\81_the_new_mutants.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/1a/TheNewMutantsPoster.jpeg"
+  },
+  {
+    "order": 82,
+    "num_str": "82",
+    "title": "Legion",
+    "filename": "82_legion.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\82_legion.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Legion_TV_series_logo.jpg"
+  },
+  {
+    "order": 83,
+    "num_str": "83",
+    "title": "The Gifted",
+    "filename": "83_the_gifted.jpg",
+    "local_path": "C:\\Users\\ranar\\.gemini\\antigravity-ide\\scratch\\MCU-BY-RR\\posters\\83_the_gifted.jpg",
+    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/43/Gifted_poster.jpeg"
+  }
+]

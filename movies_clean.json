@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "mcu-entry-1",
+    "universe": "MCU",
+    "title": "Iron Man",
+    "year": 2008,
+    "era": "Phase 1",
+    "rating": 8.0,
+    "director": "Jon Favreau",
+    "boxOffice": "$585.8M",
+    "posterUrl": "posters/01_iron_man.jpg?v=1785086116",
+    "summary": "Billionaire genius Tony Stark builds a high-tech suit of armor to fight evil as Iron Man.",
+    "keyCharacters": [
+      "Iron Man",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "The iconic Tony Stark line 'I am Iron Man' was ad-libbed by Robert Downey Jr. and became the defining quote of the MCU."
+  },
+  {
+    "id": "mcu-entry-2",
+    "universe": "MCU",
+    "title": "The Incredible Hulk",
+    "year": 2008,
+    "era": "Phase 1",
+    "rating": 7.5,
+    "director": "Louis Leterrier",
+    "boxOffice": "$264.8M",
+    "posterUrl": "posters/02_the_incredible_hulk.jpg?v=1785086119",
+    "summary": "Bruce Banner seeks a cure for the gamma radiation that transforms him into the Incredible Hulk.",
+    "keyCharacters": [
+      "The Incredible Hulk",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Edward Norton rewrote large portions of the script during production before Mark Ruffalo took over the role in 2012."
+  },
+  {
+    "id": "mcu-entry-3",
+    "universe": "MCU",
+    "title": "Iron Man 2",
+    "year": 2010,
+    "era": "Phase 1",
+    "rating": 7.6,
+    "director": "Jon Favreau",
+    "boxOffice": "$623.9M",
+    "posterUrl": "posters/03_iron_man_2.jpg?v=1785086127",
+    "summary": "Tony Stark faces pressure from the government, health issues, and Ivan Vanko (Whiplash).",
+    "keyCharacters": [
+      "Iron Man 2",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Introduced Scarlett Johansson as Natasha Romanoff (Black Widow) and Don Cheadle as James Rhodes (War Machine)."
+  },
+  {
+    "id": "mcu-entry-4",
+    "universe": "MCU",
+    "title": "Thor",
+    "year": 2011,
+    "era": "Phase 1",
+    "rating": 7.7,
+    "director": "Kenneth Branagh",
+    "boxOffice": "$449.3M",
+    "posterUrl": "posters/04_thor.jpg?v=1785086133",
+    "summary": "The powerful but arrogant god Thor is cast out of Asgard to live among humans on Earth.",
+    "keyCharacters": [
+      "Thor",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Tom Hiddleston originally auditioned for the role of Thor before Kenneth Branagh cast him as the God of Mischief, Loki."
+  },
+  {
+    "id": "mcu-entry-5",
+    "universe": "MCU",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "era": "Phase 1",
+    "rating": 7.9,
+    "director": "Joe Johnston",
+    "boxOffice": "$370.6M",
+    "posterUrl": "posters/05_captain_america_the_first_avenger.jpg?v=1785086139",
+    "summary": "Steve Rogers becomes Captain America during WWII to defeat Hydra and the Red Skull.",
+    "keyCharacters": [
+      "Captain America: The First Avenger",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Sebastian Stan was considered for Captain America before being cast as Bucky Barnes, setting up the Winter Soldier arc."
+  },
+  {
+    "id": "mcu-entry-6",
+    "universe": "MCU",
+    "title": "The Avengers",
+    "year": 2012,
+    "era": "Phase 1",
+    "rating": 8.8,
+    "director": "Joss Whedon",
+    "boxOffice": "$1.519B",
+    "posterUrl": "posters/06_the_avengers.jpg?v=1785086147",
+    "summary": "Earth's Mightiest Heroes unite for the first time to stop Loki and his alien army.",
+    "keyCharacters": [
+      "The Avengers",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Grossed over $1.5 Billion worldwide and solidified the shared universe concept as a groundbreaking cinematic milestone."
+  },
+  {
+    "id": "mcu-entry-7",
+    "universe": "MCU",
+    "title": "Iron Man 3",
+    "year": 2013,
+    "era": "Phase 2",
+    "rating": 7.8,
+    "director": "Shane Black",
+    "boxOffice": "$1.215B",
+    "posterUrl": "posters/07_iron_man_3.jpg?v=1785086153",
+    "summary": "Tony Stark confronts a formidable enemy known as the Mandarin while dealing with PTSD.",
+    "keyCharacters": [
+      "Iron Man 3",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "First MCU movie after The Avengers, focusing on Tony Stark's PTSD and panic attacks following the Battle of New York."
+  },
+  {
+    "id": "mcu-entry-8",
+    "universe": "MCU",
+    "title": "Thor: The Dark World",
+    "year": 2013,
+    "era": "Phase 2",
+    "rating": 7.4,
+    "director": "Alan Taylor",
+    "boxOffice": "$644.8M",
+    "posterUrl": "posters/08_thor_the_dark_world.jpg?v=1785086161",
+    "summary": "Thor battles Malekith and the Dark Elves to save Nine Realms and Jane Foster.",
+    "keyCharacters": [
+      "Thor: The Dark World",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Featured the Reality Stone (Aether) for the first time, leading directly into Guardians of the Galaxy's Collector scene."
+  },
+  {
+    "id": "mcu-entry-9",
+    "universe": "MCU",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "era": "Phase 2",
+    "rating": 8.9,
+    "director": "Anthony & Joe Russo",
+    "boxOffice": "$714.4M",
+    "posterUrl": "posters/09_captain_america_the_winter_soldier.jpg?v=1785086166",
+    "summary": "Captain America teams up with Black Widow and Falcon to uncover a conspiracy inside S.H.I.E.L.D.",
+    "keyCharacters": [
+      "Captain America: The Winter Soldier",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Inspired by 1970s political spy thrillers like 'All the President's Men' and 'Three Days of the Condor'."
+  },
+  {
+    "id": "mcu-entry-10",
+    "universe": "MCU",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "era": "Phase 2",
+    "rating": 8.7,
+    "director": "James Gunn",
+    "boxOffice": "$773.3M",
+    "posterUrl": "posters/10_guardians_of_the_galaxy.jpg?v=1785086180",
+    "summary": "A group of intergalactic misfits unite to stop Ronan the Accuser from destroying the galaxy.",
+    "keyCharacters": [
+      "Guardians of the Galaxy",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Chris Pratt lost 60 pounds in 6 months to transform into Star-Lord, becoming one of Marvel's breakout superstars."
+  },
+  {
+    "id": "mcu-entry-11",
+    "universe": "MCU",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "era": "Phase 2",
+    "rating": 8.2,
+    "director": "Joss Whedon",
+    "boxOffice": "$1.403B",
+    "posterUrl": "posters/11_avengers_age_of_ultron.jpg?v=1785086206",
+    "summary": "The Avengers battle Ultron, an AI obsessed with human extinction created by Tony Stark.",
+    "keyCharacters": [
+      "Avengers: Age of Ultron",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "James Spader provided both the voice and motion-capture performance for the malevolent artificial intelligence Ultron."
+  },
+  {
+    "id": "mcu-entry-12",
+    "universe": "MCU",
+    "title": "Ant-Man",
+    "year": 2015,
+    "era": "Phase 2",
+    "rating": 7.8,
+    "director": "Peyton Reed",
+    "boxOffice": "$519.3M",
+    "posterUrl": "posters/12_ant-man.jpg?v=1785086230",
+    "summary": "Thief Scott Lang gets a suit that allows him to shrink in size while increasing strength.",
+    "keyCharacters": [
+      "Ant-Man",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Edgar Wright worked on the film's development for over eight years before Peyton Reed stepped in to direct."
+  },
+  {
+    "id": "mcu-entry-13",
+    "universe": "MCU",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "era": "Phase 3",
+    "rating": 8.9,
+    "director": "Anthony & Joe Russo",
+    "boxOffice": "$1.153B",
+    "posterUrl": "posters/13_captain_america_civil_war.jpg?v=1785087743",
+    "summary": "Political pressure splits the Avengers into opposing factions led by Captain America & Iron Man.",
+    "keyCharacters": [
+      "Captain America: Civil War",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Introduced both Tom Holland's Spider-Man and Chadwick Boseman's Black Panther into the MCU."
+  },
+  {
+    "id": "mcu-entry-14",
+    "universe": "MCU",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "era": "Phase 3",
+    "rating": 8.1,
+    "director": "Scott Derrickson",
+    "boxOffice": "$677.8M",
+    "posterUrl": "posters/14_doctor_strange.jpg?v=1785086257",
+    "summary": "Surgeon Stephen Strange learns the mystic arts after a car crash ends his surgical career.",
+    "keyCharacters": [
+      "Doctor Strange",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Benedict Cumberbatch also provided motion capture and voice work for Dormammu, fighting himself in the climax."
+  },
+  {
+    "id": "mcu-entry-15",
+    "universe": "MCU",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "year": 2017,
+    "era": "Phase 3",
+    "rating": 8.4,
+    "director": "James Gunn",
+    "boxOffice": "$863.8M",
+    "posterUrl": "posters/15_guardians_of_the_galaxy_vol._2.jpg?v=1785086271",
+    "summary": "The Guardians struggle to keep their newfound family together while unraveling Peter Quill's lineage.",
+    "keyCharacters": [
+      "Guardians of the Galaxy Vol. 2",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Kurt Russell plays Ego the Living Planet, making him Peter Quill's celestial father in a cosmic story of family."
+  },
+  {
+    "id": "mcu-entry-16",
+    "universe": "MCU",
+    "title": "Spider-Man: Homecoming",
+    "year": 2017,
+    "era": "Phase 3",
+    "rating": 8.3,
+    "director": "Jon Watts",
+    "boxOffice": "$880.2M",
+    "posterUrl": "posters/16_spider-man_homecoming.jpg?v=1785086282",
+    "summary": "Peter Parker balances high school life with being Spider-Man under Tony Stark's guidance.",
+    "keyCharacters": [
+      "Spider-Man: Homecoming",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "The title refers both to the high school homecoming dance and Spider-Man's official return home to Marvel Studios."
+  },
+  {
+    "id": "mcu-entry-17",
+    "universe": "MCU",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "era": "Phase 3",
+    "rating": 8.8,
+    "director": "Taika Waititi",
+    "boxOffice": "$854.0M",
+    "posterUrl": "posters/17_thor_ragnarok.jpg?v=1785086286",
+    "summary": "Imprisoned on planet Sakaar, Thor must race against time to stop Hela from destroying Asgard.",
+    "keyCharacters": [
+      "Thor: Ragnarok",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Taika Waititi improvised many lines as Korg and completely revamped Thor's tone into a cosmic comedy masterpiece."
+  },
+  {
+    "id": "mcu-entry-18",
+    "universe": "MCU",
+    "title": "Black Panther",
+    "year": 2018,
+    "era": "Phase 3",
+    "rating": 8.9,
+    "director": "Ryan Coogler",
+    "boxOffice": "$1.347B",
+    "posterUrl": "posters/18_black_panther.jpg?v=1785086290",
+    "summary": "T'Challa returns home to Wakanda to take his throne, facing challenge from Erik Killmonger.",
+    "keyCharacters": [
+      "Black Panther",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "First superhero movie ever nominated for Best Picture at the Academy Awards, winning three Oscars."
+  },
+  {
+    "id": "mcu-entry-19",
+    "universe": "MCU",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "era": "Phase 3",
+    "rating": 9.3,
+    "director": "Anthony & Joe Russo",
+    "boxOffice": "$2.048B",
+    "posterUrl": "posters/19_avengers_infinity_war.jpg?v=1785086296",
+    "summary": "The Avengers and their allies sacrifice all in an attempt to defeat the powerful Thanos.",
+    "keyCharacters": [
+      "Avengers: Infinity War",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Shot entirely with IMAX cameras, ending in the shocking 'Snap' that dissolved half of all life in the universe."
+  },
+  {
+    "id": "mcu-entry-20",
+    "universe": "MCU",
+    "title": "Ant-Man and the Wasp",
+    "year": 2018,
+    "era": "Phase 3",
+    "rating": 7.7,
+    "director": "Peyton Reed",
+    "boxOffice": "$622.7M",
+    "posterUrl": "posters/20_ant-man_and_the_wasp.jpg?v=1785086301",
+    "summary": "Scott Lang teams up with Hope van Dyne (The Wasp) to uncover secrets from the Quantum Realm.",
+    "keyCharacters": [
+      "Ant-Man and the Wasp",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "First MCU film to feature a female hero in the title line-up with Evangeline Lilly as Hope van Dyne."
+  },
+  {
+    "id": "mcu-entry-21",
+    "universe": "MCU",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "era": "Phase 3",
+    "rating": 7.8,
+    "director": "Anna Boden & Ryan Fleck",
+    "boxOffice": "$1.128B",
+    "posterUrl": "posters/21_captain_marvel.jpg?v=1785086311",
+    "summary": "Carol Danvers becomes one of the universe's most powerful heroes during a galactic war.",
+    "keyCharacters": [
+      "Captain Marvel",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Brie Larson underwent nine months of intense strength training, learning judo, boxing, and wrestling for the role."
+  },
+  {
+    "id": "mcu-entry-22",
+    "universe": "MCU",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "era": "Phase 3",
+    "rating": 9.5,
+    "director": "Anthony & Joe Russo",
+    "boxOffice": "$2.798B",
+    "posterUrl": "posters/22_avengers_endgame.jpg?v=1785086330",
+    "summary": "After Thanos snapped away half of all life, the surviving Avengers assemble to reverse his actions.",
+    "keyCharacters": [
+      "Avengers: Endgame",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Became the highest-grossing film of all time upon release, capping off the 22-film Infinity Saga."
+  },
+  {
+    "id": "mcu-entry-23",
+    "universe": "MCU",
+    "title": "Spider-Man: Far From Home",
+    "year": 2019,
+    "era": "Phase 3",
+    "rating": 8.2,
+    "director": "Jon Watts",
+    "boxOffice": "$1.132B",
+    "posterUrl": "posters/23_spider-man_far_from_home.jpg?v=1785086344",
+    "summary": "Following the events of Endgame, Spider-Man must step up to take on new threats in Europe.",
+    "keyCharacters": [
+      "Spider-Man: Far From Home",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Explores the grief and legacy left behind by Tony Stark in the aftermath of the Avengers' victory."
+  },
+  {
+    "id": "mcu-entry-24",
+    "universe": "MCU",
+    "title": "Black Widow",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 7.7,
+    "director": "Cate Shortland",
+    "boxOffice": "$379.8M",
+    "posterUrl": "posters/24_black_widow.jpg?v=1785086351",
+    "summary": "Natasha Romanoff confronts the darker parts of her ledger when a dangerous conspiracy arises.",
+    "keyCharacters": [
+      "Black Widow",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Set between Civil War and Infinity War, introducing Florence Pugh as Yelena Belova."
+  },
+  {
+    "id": "mcu-entry-25",
+    "universe": "MCU",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 8.2,
+    "director": "Destin Daniel Cretton",
+    "boxOffice": "$432.2M",
+    "posterUrl": "posters/25_shang-chi_and_the_legend_of_the_ten_rings.jpg?v=1785086354",
+    "summary": "Shang-Chi must confront the past he thought he left behind when he is drawn into the Ten Rings.",
+    "keyCharacters": [
+      "Shang-Chi and the Legend of the Ten Rings",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Features groundbreaking martial arts choreography inspired by wuxia classics and Jackie Chan."
+  },
+  {
+    "id": "mcu-entry-26",
+    "universe": "MCU",
+    "title": "Eternals",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 7.3,
+    "director": "Chlo\u00e9 Zhao",
+    "boxOffice": "$402.1M",
+    "posterUrl": "posters/26_eternals.jpg?v=1785086356",
+    "summary": "Immortal beings who lived on Earth secretly shape its history and civilizations for millennia.",
+    "keyCharacters": [
+      "Eternals",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Directed by Academy Award winner Chlo\u00e9 Zhao, featuring Marvel's first deaf superhero and first openly gay superhero."
+  },
+  {
+    "id": "mcu-entry-27",
+    "universe": "MCU",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 9.2,
+    "director": "Jon Watts",
+    "boxOffice": "$1.922B",
+    "posterUrl": "posters/27_spider-man_no_way_home.jpg?v=1785086364",
+    "summary": "With Spider-Man's identity revealed, Peter asks Doctor Strange for help, tearing open the Multiverse.",
+    "keyCharacters": [
+      "Spider-Man: No Way Home",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Brought back Tobey Maguire and Andrew Garfield alongside villain actors Willem Dafoe, Alfred Molina, and Jamie Foxx."
+  },
+  {
+    "id": "mcu-entry-28",
+    "universe": "MCU",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "era": "Phase 4",
+    "rating": 8.1,
+    "director": "Sam Raimi",
+    "boxOffice": "$955.8M",
+    "posterUrl": "posters/28_doctor_strange_in_the_multiverse_of_madness.jpg?v=1785086398",
+    "summary": "Doctor Strange journeys into the multiverse to protect America Chavez from the Scarlet Witch.",
+    "keyCharacters": [
+      "Doctor Strange in the Multiverse of Madness",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Sam Raimi returned to superhero directing, blending MCU multiverse lore with classic horror elements."
+  },
+  {
+    "id": "mcu-entry-29",
+    "universe": "MCU",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "era": "Phase 4",
+    "rating": 7.4,
+    "director": "Taika Waititi",
+    "boxOffice": "$760.9M",
+    "posterUrl": "posters/29_thor_love_and_thunder.jpg?v=1785086412",
+    "summary": "Thor enlists the help of Valkyrie, Korg, and Jane Foster to fight Gorr the God Butcher.",
+    "keyCharacters": [
+      "Thor: Love and Thunder",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Natalie Portman returned as Jane Foster, wielding Mjolnir as the Mighty Thor alongside Christian Bale's Gorr."
+  },
+  {
+    "id": "mcu-entry-30",
+    "universe": "MCU",
+    "title": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "era": "Phase 4",
+    "rating": 8.0,
+    "director": "Ryan Coogler",
+    "boxOffice": "$859.2M",
+    "posterUrl": "posters/30_black_panther_wakanda_forever.jpg?v=1785086418",
+    "summary": "Wakanda fights to protect their nation from intervening world powers following King T'Challa's death.",
+    "keyCharacters": [
+      "Black Panther: Wakanda Forever",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Honored the legacy of Chadwick Boseman, passing the mantle of Black Panther to Letitia Wright's Shuri."
+  },
+  {
+    "id": "mcu-entry-31",
+    "universe": "MCU",
+    "title": "WandaVision",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 8.5,
+    "director": "Matt Shakman",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/31_wandavision.jpg?v=1785086422",
+    "summary": "Blends classic television style with the MCU as Wanda Maximoff & Vision live an ideal suburban life.",
+    "keyCharacters": [
+      "WandaVision",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Nominated for 23 Primetime Emmy Awards, launching Phase 4 of the MCU on Disney+."
+  },
+  {
+    "id": "mcu-entry-32",
+    "universe": "MCU",
+    "title": "The Falcon and the Winter Soldier",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 7.8,
+    "director": "Kari Skogland",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/32_the_falcon_and_the_winter_soldier.jpg?v=1785086423",
+    "summary": "Sam Wilson and Bucky Barnes team up on a global adventure that tests their abilities and patience.",
+    "keyCharacters": [
+      "The Falcon and the Winter Soldier",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Explores the racial and social weight of Steve Rogers' shield as Sam Wilson accepts the mantle of Captain America."
+  },
+  {
+    "id": "mcu-entry-33",
+    "universe": "MCU",
+    "title": "Loki",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 8.8,
+    "director": "Kate Herron",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/33_loki.jpg?v=1785087764",
+    "summary": "Mercurial villain Loki resumes his role as the God of Mischief in a new series after Endgame.",
+    "keyCharacters": [
+      "Loki",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Introduced the TVA (Time Variance Authority) and Jonathan Majors as He Who Remains, initiating the Multiverse Saga."
+  },
+  {
+    "id": "mcu-entry-34",
+    "universe": "MCU",
+    "title": "What If...?",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 8.2,
+    "director": "Bryan Andrews",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/34_what_if....jpg?v=1785086449",
+    "summary": "Exploring pivotal moments from the MCU and turning them on their head into alternate realities.",
+    "keyCharacters": [
+      "What If...?",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Features the final voice performance of Chadwick Boseman as T'Challa / Star-Lord."
+  },
+  {
+    "id": "mcu-entry-35",
+    "universe": "MCU",
+    "title": "Hawkeye",
+    "year": 2021,
+    "era": "Phase 4",
+    "rating": 8.0,
+    "director": "Rhys Thomas",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/35_hawkeye.jpg?v=1785086467",
+    "summary": "Clint Barton must partner with young archer Kate Bishop to unravel a criminal conspiracy.",
+    "keyCharacters": [
+      "Hawkeye",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-36",
+    "universe": "MCU",
+    "title": "Moon Knight",
+    "year": 2022,
+    "era": "Phase 4",
+    "rating": 8.1,
+    "director": "Mohamed Diab",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/36_moon_knight.jpg?v=1785086472",
+    "summary": "Steven Grant discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector.",
+    "keyCharacters": [
+      "Moon Knight",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-37",
+    "universe": "MCU",
+    "title": "Ms. Marvel",
+    "year": 2022,
+    "era": "Phase 4",
+    "rating": 7.6,
+    "director": "Adil & Bilall",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/37_ms._marvel.jpg?v=1785086474",
+    "summary": "Kamala Khan, an Avengers fan-fic writer, gains superpowers of her own from a mysterious bangle.",
+    "keyCharacters": [
+      "Ms. Marvel",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-38",
+    "universe": "MCU",
+    "title": "She-Hulk: Attorney at Law",
+    "year": 2022,
+    "era": "Phase 4",
+    "rating": 7.2,
+    "director": "Kat Coiro",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/38_she-hulk_attorney_at_law.jpg?v=1785086478",
+    "summary": "Jennifer Walters navigates the complicated life of a single, 30-something attorney who is also a 6-foot-7 hulk.",
+    "keyCharacters": [
+      "She-Hulk: Attorney at Law",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-39",
+    "universe": "MCU",
+    "title": "Daredevil (Season 1\u20133)",
+    "year": 2015,
+    "era": "Phase 4",
+    "rating": 8.9,
+    "director": "Marvel Television",
+    "boxOffice": "Netflix / Disney+",
+    "posterUrl": "posters/39_daredevil_(season_13).jpg?v=1785089457",
+    "summary": "Blind lawyer Matt Murdock fights crime as a vigilante in New York's Hell's Kitchen.",
+    "keyCharacters": [
+      "Daredevil (Season 1\u20133)",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-40",
+    "universe": "MCU",
+    "title": "Jessica Jones",
+    "year": 2015,
+    "era": "Phase 4",
+    "rating": 8.3,
+    "director": "Marvel Television",
+    "boxOffice": "Netflix / Disney+",
+    "posterUrl": "posters/40_jessica_jones.jpg?v=1785086514",
+    "summary": "Following a tragic end to her brief superhero career, Jessica Jones tries to rebuild her life as a PI.",
+    "keyCharacters": [
+      "Jessica Jones",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-41",
+    "universe": "MCU",
+    "title": "Luke Cage",
+    "year": 2016,
+    "era": "Phase 4",
+    "rating": 8.1,
+    "director": "Marvel Television",
+    "boxOffice": "Netflix / Disney+",
+    "posterUrl": "posters/41_luke_cage.jpg?v=1785086524",
+    "summary": "Given super strength and unbreakable skin, Luke Cage fights for Harlem's heart and soul.",
+    "keyCharacters": [
+      "Luke Cage",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-42",
+    "universe": "MCU",
+    "title": "Iron Fist",
+    "year": 2017,
+    "era": "Phase 4",
+    "rating": 7.4,
+    "director": "Marvel Television",
+    "boxOffice": "Netflix / Disney+",
+    "posterUrl": "posters/42_iron_fist.jpg?v=1785086534",
+    "summary": "Danny Rand returns to NYC after years missing to reclaim his family company and fulfill his destiny as Iron Fist.",
+    "keyCharacters": [
+      "Iron Fist",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-43",
+    "universe": "MCU",
+    "title": "The Defenders",
+    "year": 2017,
+    "era": "Phase 4",
+    "rating": 8.0,
+    "director": "Marvel Television",
+    "boxOffice": "Netflix / Disney+",
+    "posterUrl": "posters/43_the_defenders.jpg?v=1785086541",
+    "summary": "Daredevil, Jessica Jones, Luke Cage, and Iron Fist team up to fight a common enemy in New York City.",
+    "keyCharacters": [
+      "The Defenders",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-44",
+    "universe": "MCU",
+    "title": "The Punisher",
+    "year": 2017,
+    "era": "Phase 4",
+    "rating": 8.6,
+    "director": "Marvel Television",
+    "boxOffice": "Netflix / Disney+",
+    "posterUrl": "posters/44_the_punisher.jpg?v=1785087802",
+    "summary": "Frank Castle uncovers a conspiracy that runs far deeper than New York's criminal underworld.",
+    "keyCharacters": [
+      "The Punisher",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 4 universe timeline."
+  },
+  {
+    "id": "mcu-entry-45",
+    "universe": "MCU",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": 2023,
+    "era": "Phase 5",
+    "rating": 7.3,
+    "director": "Peyton Reed",
+    "boxOffice": "$476.1M",
+    "posterUrl": "posters/45_ant-man_and_the_wasp_quantumania.jpg?v=1785087822",
+    "summary": "Scott Lang and Hope van Dyne explore the Quantum Realm and interact with strange new creatures and Kang.",
+    "keyCharacters": [
+      "Ant-Man and the Wasp: Quantumania",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-46",
+    "universe": "MCU",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "era": "Phase 5",
+    "rating": 8.7,
+    "director": "James Gunn",
+    "boxOffice": "$845.6M",
+    "posterUrl": "posters/46_guardians_of_the_galaxy_vol._3.jpg?v=1785089604",
+    "summary": "The Guardians rally to defend one of their own and protect the universe in an emotional journey.",
+    "keyCharacters": [
+      "Guardians of the Galaxy Vol. 3",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-47",
+    "universe": "MCU",
+    "title": "The Marvels",
+    "year": 2023,
+    "era": "Phase 5",
+    "rating": 7.1,
+    "director": "Nia DaCosta",
+    "boxOffice": "$206.1M",
+    "posterUrl": "posters/47_the_marvels.jpg?v=1785087844",
+    "summary": "Carol Danvers, Kamala Khan, and Monica Rambeau begin swapping places whenever they use their powers.",
+    "keyCharacters": [
+      "The Marvels",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-48",
+    "universe": "MCU",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "era": "Phase 5",
+    "rating": 9.1,
+    "director": "Shawn Levy",
+    "boxOffice": "$1.338B",
+    "posterUrl": "posters/48_deadpool_wolverine.jpg?v=1785086686",
+    "summary": "Wade Wilson & Wolverine team up in an epic multiverse mission across the TVA and Void.",
+    "keyCharacters": [
+      "Deadpool & Wolverine",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "First R-rated film in the MCU, breaking box office records with Ryan Reynolds and Hugh Jackman."
+  },
+  {
+    "id": "mcu-entry-49",
+    "universe": "MCU",
+    "title": "Captain America: Brave New World",
+    "year": 2025,
+    "era": "Phase 5",
+    "rating": 8.2,
+    "director": "Julius Onah",
+    "boxOffice": "Upcoming 2025",
+    "posterUrl": "posters/49_captain_america_brave_new_world.jpg?v=1785086703",
+    "summary": "Sam Wilson takes center stage as Captain America in a gripping political thriller featuring Red Hulk.",
+    "keyCharacters": [
+      "Captain America: Brave New World",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-50",
+    "universe": "MCU",
+    "title": "Thunderbolts*",
+    "year": 2025,
+    "era": "Phase 5",
+    "rating": 8.1,
+    "director": "Jake Schreier",
+    "boxOffice": "Upcoming 2025",
+    "posterUrl": "posters/50_thunderbolts.jpg?v=1785087852",
+    "summary": "An antihero team of misfits executes secret government missions for the CIA and Valentina Allegra de Fontaine.",
+    "keyCharacters": [
+      "Thunderbolts*",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-51",
+    "universe": "MCU",
+    "title": "Secret Invasion",
+    "year": 2023,
+    "era": "Phase 5",
+    "rating": 7.2,
+    "director": "Ali Selim",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/51_secret_invasion.jpg?v=1785087860",
+    "summary": "Fury and Talos try to stop the Skrulls who have infiltrated the highest spheres of the Marvel Universe.",
+    "keyCharacters": [
+      "Secret Invasion",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-52",
+    "universe": "MCU",
+    "title": "Loki (Season 2)",
+    "year": 2023,
+    "era": "Phase 5",
+    "rating": 8.7,
+    "director": "Justin Benson & Aaron Moorhead",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/52_loki_(season_2).jpg?v=1785087867",
+    "summary": "Loki navigates an ever-expanding, increasingly dangerous multiverse to save the TVA timeline.",
+    "keyCharacters": [
+      "Loki (Season 2)",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-53",
+    "universe": "MCU",
+    "title": "Echo",
+    "year": 2024,
+    "era": "Phase 5",
+    "rating": 7.5,
+    "director": "Sydney Freeland",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/53_echo.jpg?v=1785087886",
+    "summary": "Maya Lopez must face her past, reconnect with her Native American roots, and embrace community.",
+    "keyCharacters": [
+      "Echo",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-54",
+    "universe": "MCU",
+    "title": "Agatha All Along",
+    "year": 2024,
+    "era": "Phase 5",
+    "rating": 8.3,
+    "director": "Jac Schaeffer",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/54_agatha_all_along.jpg?v=1785088421",
+    "summary": "Agatha Harkness regains her freedom with the help of a teen and sets off on the Witches' Road.",
+    "keyCharacters": [
+      "Agatha All Along",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-55",
+    "universe": "MCU",
+    "title": "Daredevil: Born Again",
+    "year": 2025,
+    "era": "Phase 5",
+    "rating": 8.8,
+    "director": "Michael Cuesta",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/55_daredevil_born_again.jpg?v=1785087895",
+    "summary": "Matt Murdock and Wilson Fisk attempt to serve New York City while confronting their dark alter-egos.",
+    "keyCharacters": [
+      "Daredevil: Born Again",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-56",
+    "universe": "MCU",
+    "title": "Ironheart",
+    "year": 2025,
+    "era": "Phase 5",
+    "rating": 7.9,
+    "director": "Sam Bailey",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/56_ironheart.jpg?v=1785087898",
+    "summary": "Riri Williams creates the most advanced suit of armor since Iron Man in MIT.",
+    "keyCharacters": [
+      "Ironheart",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-57",
+    "universe": "MCU",
+    "title": "X-Men '97",
+    "year": 2024,
+    "era": "Phase 5",
+    "rating": 8.9,
+    "director": "Jake Castorena",
+    "boxOffice": "Disney+",
+    "posterUrl": "posters/57_x-men_97.jpg?v=1785087908",
+    "summary": "A band of mutants who use their uncanny gifts to protect a world that hates and fears them.",
+    "keyCharacters": [
+      "X-Men '97",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-58",
+    "universe": "MCU",
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "era": "Phase 5",
+    "rating": 8.5,
+    "director": "Matt Shakman",
+    "boxOffice": "Upcoming 2025",
+    "posterUrl": "posters/58_the_fantastic_four_first_steps.jpg?v=1785087919",
+    "summary": "Marvel's First Family introduces Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm in retro-futuristic 1960s.",
+    "keyCharacters": [
+      "The Fantastic Four: First Steps",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-59",
+    "universe": "MCU",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "era": "Phase 5",
+    "rating": 8.5,
+    "director": "Destin Daniel Cretton",
+    "boxOffice": "Upcoming 2026",
+    "posterUrl": "posters/59_spider-man_brand_new_day.jpg?v=1785089704",
+    "summary": "Peter Parker embarks on a brand new chapter following the memory wipe of No Way Home.",
+    "keyCharacters": [
+      "Spider-Man: Brand New Day",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-60",
+    "universe": "MCU",
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "era": "Phase 5",
+    "rating": 9.0,
+    "director": "Anthony & Joe Russo",
+    "boxOffice": "Upcoming 2026",
+    "posterUrl": "posters/60_avengers_doomsday.jpg?v=1785087935",
+    "summary": "Doctor Doom (Robert Downey Jr.) emerges as the ultimate cosmic threat across the Multiverse.",
+    "keyCharacters": [
+      "Avengers: Doomsday",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-61",
+    "universe": "MCU",
+    "title": "Avengers: Secret Wars",
+    "year": 2027,
+    "era": "Phase 5",
+    "rating": 9.2,
+    "director": "Anthony & Joe Russo",
+    "boxOffice": "Upcoming 2027",
+    "posterUrl": "posters/61_avengers_secret_wars.jpg?v=1785088588",
+    "summary": "The culmination of the Multiverse Saga where timelines collide into Battleworld.",
+    "keyCharacters": [
+      "Avengers: Secret Wars",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Phase 5 universe timeline."
+  },
+  {
+    "id": "mcu-entry-62",
+    "universe": "MCU",
+    "title": "Venom",
+    "year": 2018,
+    "era": "Sony Spider-Man Universe",
+    "rating": 7.8,
+    "director": "Ruben Fleischer",
+    "boxOffice": "$856.1M",
+    "posterUrl": "posters/62_venom.jpg?v=1785088438",
+    "summary": "Journalist Eddie Brock becomes host to an alien symbiote that grants him superpowers as Venom.",
+    "keyCharacters": [
+      "Venom",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "mcu-entry-63",
+    "universe": "MCU",
+    "title": "Venom: Let There Be Carnage",
+    "year": 2021,
+    "era": "Sony Spider-Man Universe",
+    "rating": 7.6,
+    "director": "Andy Serkis",
+    "boxOffice": "$506.9M",
+    "posterUrl": "posters/63_venom_let_there_be_carnage.jpg?v=1785087965",
+    "summary": "Eddie Brock & Venom face off against serial killer Cletus Kasady, host of Carnage.",
+    "keyCharacters": [
+      "Venom: Let There Be Carnage",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "mcu-entry-64",
+    "universe": "MCU",
+    "title": "Morbius",
+    "year": 2022,
+    "era": "Sony Spider-Man Universe",
+    "rating": 7.1,
+    "director": "Daniel Espinosa",
+    "boxOffice": "$167.5M",
+    "posterUrl": "posters/64_morbius.jpg?v=1785087972",
+    "summary": "Biochemist Michael Morbius tries to cure himself of a rare blood disease, infecting himself with vampirism.",
+    "keyCharacters": [
+      "Morbius",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "mcu-entry-65",
+    "universe": "MCU",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "era": "Sony Spider-Man Universe",
+    "rating": 9.0,
+    "director": "Joaquim Dos Santos",
+    "boxOffice": "$690.9M",
+    "posterUrl": "posters/65_spider-man_across_the_spider-verse.jpg?v=1785087125",
+    "summary": "Miles Morales catapults across the Multiverse where he encounters a team of Spider-People.",
+    "keyCharacters": [
+      "Spider-Man: Across the Spider-Verse",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "mcu-entry-66",
+    "universe": "MCU",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "year": 2025,
+    "era": "Sony Spider-Man Universe",
+    "rating": 9.1,
+    "director": "Joaquim Dos Santos",
+    "boxOffice": "Upcoming 2025",
+    "posterUrl": "posters/66_spider-man_beyond_the_spider-verse.jpg?v=1785087127",
+    "summary": "The thrilling conclusion to Miles Morales' multiverse journey across the Spider-Verse.",
+    "keyCharacters": [
+      "Spider-Man: Beyond the Spider-Verse",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "mcu-entry-67",
+    "universe": "MCU",
+    "title": "Madame Web",
+    "year": 2024,
+    "era": "Sony Spider-Man Universe",
+    "rating": 6.8,
+    "director": "S.J. Clarkson",
+    "boxOffice": "$100.3M",
+    "posterUrl": "posters/67_madame_web.jpg?v=1785087131",
+    "summary": "Cassandra Webb develops clairvoyant abilities that allow her to see into the future.",
+    "keyCharacters": [
+      "Madame Web",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "mcu-entry-68",
+    "universe": "MCU",
+    "title": "Kraven the Hunter",
+    "year": 2024,
+    "era": "Sony Spider-Man Universe",
+    "rating": 7.4,
+    "director": "J.C. Chandor",
+    "boxOffice": "Dec 2024",
+    "posterUrl": "posters/68_kraven_the_hunter.jpg?v=1785087141",
+    "summary": "Russian immigrant Sergei Kravinoff is on a mission to prove that he is the greatest hunter in the world.",
+    "keyCharacters": [
+      "Kraven the Hunter",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the MCU Sony Spider-Man Universe universe timeline."
+  },
+  {
+    "id": "foxu-entry-69",
+    "universe": "FOXU",
+    "title": "X-Men",
+    "year": 2000,
+    "era": "Original X-Men",
+    "rating": 8.0,
+    "director": "Bryan Singer",
+    "boxOffice": "$296.3M",
+    "posterUrl": "posters/69_x-men.jpg?v=1785087144",
+    "summary": "In a world where mutants exist, Professor X and Magneto fight over humanity's future.",
+    "keyCharacters": [
+      "X-Men",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Released in 2000, launching the modern superhero movie era and Hugh Jackman's 24-year run as Wolverine."
+  },
+  {
+    "id": "foxu-entry-70",
+    "universe": "FOXU",
+    "title": "X2: X-Men United",
+    "year": 2003,
+    "era": "Original X-Men",
+    "rating": 8.2,
+    "director": "Bryan Singer",
+    "boxOffice": "$407.7M",
+    "posterUrl": "posters/70_x2_x-men_united.jpg?v=1785087158",
+    "summary": "The X-Men band together to find a mutant assassin while Colonel Stryker targets the academy.",
+    "keyCharacters": [
+      "X2: X-Men United",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Widely regarded as one of the greatest superhero sequels, adapting the classic 'God Loves, Man Kills' storyline."
+  },
+  {
+    "id": "foxu-entry-71",
+    "universe": "FOXU",
+    "title": "X-Men: The Last Stand",
+    "year": 2006,
+    "era": "Original X-Men",
+    "rating": 7.6,
+    "director": "Brett Ratner",
+    "boxOffice": "$460.4M",
+    "posterUrl": "posters/71_x-men_the_last_stand.jpg?v=1785088024",
+    "summary": "A cure for mutancy threatens to alter history, forcing X-Men into ultimate war with Dark Phoenix.",
+    "keyCharacters": [
+      "X-Men: The Last Stand",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU Original X-Men universe timeline."
+  },
+  {
+    "id": "foxu-entry-72",
+    "universe": "FOXU",
+    "title": "X-Men Origins: Wolverine",
+    "year": 2009,
+    "era": "Original X-Men",
+    "rating": 7.5,
+    "director": "Gavin Hood",
+    "boxOffice": "$373.1M",
+    "posterUrl": "posters/72_x-men_origins_wolverine.jpg?v=1785088073",
+    "summary": "Wolverine's violent past is revealed, including his relationship with Sabretooth and Weapon X program.",
+    "keyCharacters": [
+      "X-Men Origins: Wolverine",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU Original X-Men universe timeline."
+  },
+  {
+    "id": "foxu-entry-73",
+    "universe": "FOXU",
+    "title": "X-Men: First Class",
+    "year": 2011,
+    "era": "First Class",
+    "rating": 8.3,
+    "director": "Matthew Vaughn",
+    "boxOffice": "$353.6M",
+    "posterUrl": "posters/73_x-men_first_class.jpg?v=1785088117",
+    "summary": "In the 1960s, Charles Xavier and Erik Lehnsherr unite mutants during the Cuban Missile Crisis.",
+    "keyCharacters": [
+      "X-Men: First Class",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU First Class universe timeline."
+  },
+  {
+    "id": "foxu-entry-74",
+    "universe": "FOXU",
+    "title": "The Wolverine",
+    "year": 2013,
+    "era": "First Class",
+    "rating": 7.9,
+    "director": "James Mangold",
+    "boxOffice": "$414.8M",
+    "posterUrl": "posters/74_the_wolverine.jpg?v=1785087254",
+    "summary": "Wolverine travels to Japan to meet an old acquaintance, facing deadly samurai and Yakuza.",
+    "keyCharacters": [
+      "The Wolverine",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU First Class universe timeline."
+  },
+  {
+    "id": "foxu-entry-75",
+    "universe": "FOXU",
+    "title": "X-Men: Days of Future Past",
+    "year": 2014,
+    "era": "First Class",
+    "rating": 8.8,
+    "director": "Bryan Singer",
+    "boxOffice": "$746.0M",
+    "posterUrl": "posters/75_x-men_days_of_future_past.jpg?v=1785087288",
+    "summary": "The X-Men send Wolverine to the past in a desperate effort to change history and save the future.",
+    "keyCharacters": [
+      "X-Men: Days of Future Past",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU First Class universe timeline."
+  },
+  {
+    "id": "foxu-entry-76",
+    "universe": "FOXU",
+    "title": "Deadpool",
+    "year": 2016,
+    "era": "Deadpool & Wolverine",
+    "rating": 8.6,
+    "director": "Tim Miller",
+    "boxOffice": "$782.8M",
+    "posterUrl": "posters/76_deadpool.jpg?v=1785087296",
+    "summary": "A wisecracking mercenary with accelerated healing adopts the alter ego Deadpool to hunt the man who ruined his life.",
+    "keyCharacters": [
+      "Deadpool",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Became the highest-grossing R-rated film at the time of its release after a decade of passion from Ryan Reynolds."
+  },
+  {
+    "id": "foxu-entry-77",
+    "universe": "FOXU",
+    "title": "X-Men: Apocalypse",
+    "year": 2016,
+    "era": "First Class",
+    "rating": 7.7,
+    "director": "Bryan Singer",
+    "boxOffice": "$543.9M",
+    "posterUrl": "posters/77_x-men_apocalypse.jpg?v=1785087318",
+    "summary": "The ancient mutant En Sabah Nur awakens and recruits Four Horsemen to cleanse humanity.",
+    "keyCharacters": [
+      "X-Men: Apocalypse",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU First Class universe timeline."
+  },
+  {
+    "id": "foxu-entry-78",
+    "universe": "FOXU",
+    "title": "Logan",
+    "year": 2017,
+    "era": "Deadpool & Wolverine",
+    "rating": 9.0,
+    "director": "James Mangold",
+    "boxOffice": "$619.2M",
+    "posterUrl": "posters/78_logan.jpg?v=1785087323",
+    "summary": "In a bleak future, an aging Logan and ailing Xavier protect a young mutant girl named Laura (X-23).",
+    "keyCharacters": [
+      "Logan",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "First live-action superhero film nominated for Best Adapted Screenplay at the Academy Awards."
+  },
+  {
+    "id": "foxu-entry-79",
+    "universe": "FOXU",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "era": "Deadpool & Wolverine",
+    "rating": 8.4,
+    "director": "David Leitch",
+    "boxOffice": "$785.8M",
+    "posterUrl": "posters/79_deadpool_2.jpg?v=1785087362",
+    "summary": "Deadpool forms the X-Force to protect a young mutant boy from time-traveling soldier Cable.",
+    "keyCharacters": [
+      "Deadpool 2",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU Deadpool & Wolverine universe timeline."
+  },
+  {
+    "id": "foxu-entry-80",
+    "universe": "FOXU",
+    "title": "X-Men: Dark Phoenix",
+    "year": 2019,
+    "era": "First Class",
+    "rating": 7.2,
+    "director": "Simon Kinberg",
+    "boxOffice": "$252.4M",
+    "posterUrl": "posters/80_x-men_dark_phoenix.jpg?v=1785087392",
+    "summary": "Jean Grey develops incredible cosmic powers that corrupt her into the dangerous Dark Phoenix.",
+    "keyCharacters": [
+      "X-Men: Dark Phoenix",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU First Class universe timeline."
+  },
+  {
+    "id": "foxu-entry-81",
+    "universe": "FOXU",
+    "title": "The New Mutants",
+    "year": 2020,
+    "era": "Sci-Fi Titans",
+    "rating": 7.0,
+    "director": "Josh Boone",
+    "boxOffice": "$49.2M",
+    "posterUrl": "posters/81_the_new_mutants.jpg?v=1785087403",
+    "summary": "Five young mutants discover their abilities while held in a secret facility against their will.",
+    "keyCharacters": [
+      "The New Mutants",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU Sci-Fi Titans universe timeline."
+  },
+  {
+    "id": "foxu-entry-82",
+    "universe": "FOXU",
+    "title": "Legion",
+    "year": 2017,
+    "era": "Sci-Fi Titans",
+    "rating": 8.5,
+    "director": "Noah Hawley",
+    "boxOffice": "FX / Hulu",
+    "posterUrl": "posters/82_legion.jpg?v=1785087413",
+    "summary": "David Haller, a troubled young man diagnosed with schizophrenia, discovers he is Xavier's powerful mutant son.",
+    "keyCharacters": [
+      "Legion",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU Sci-Fi Titans universe timeline."
+  },
+  {
+    "id": "foxu-entry-83",
+    "universe": "FOXU",
+    "title": "The Gifted",
+    "year": 2017,
+    "era": "Sci-Fi Titans",
+    "rating": 7.7,
+    "director": "Matt Nix",
+    "boxOffice": "Fox TV",
+    "posterUrl": "posters/83_the_gifted.jpg?v=1785087451",
+    "summary": "Suburban parents go on the run from the government after discovering their children possess mutant powers.",
+    "keyCharacters": [
+      "The Gifted",
+      "Multiverse",
+      "Marvel"
+    ],
+    "trivia": "Key entry in the FOXU Sci-Fi Titans universe timeline."
+  }
+]
